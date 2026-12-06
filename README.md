@@ -24,11 +24,11 @@ Get the latest Windows release from the Releases page:
 ### Print Preview
 ![Print Preview](screenshots/ss8.png)
 
-### Windows Visual Styles Support
-![Visual Styles Themeing](screenshots/ss9.png)
+### Save Ink Mode (Grey Squares)
+![Save Ink Mode](screenshots/ss9.png)
 
-### Startup Window
-![Initial Form](screenshots/ss10.png)
+### Puzzle Generation Options Dialog
+![Puzzle Generation Options](screenshots/ss10.png)
 
 ---
 
