@@ -1,0 +1,18 @@
+Puzzle Generator (Earl Eagle Puzzle Constructor) - Binary License
+
+Copyright (c) Lewis Miller
+
+Permission is granted to download, install, and use this compiled binary
+distribution and its accompanying sample clue files free of charge for
+personal or non-commercial use.
+
+Redistribution of the unmodified release archive is permitted provided this
+license notice is retained intact.
+
+Restrictions:
+- You may not sell, resell, rent, or bundle this software for commercial sale.
+- You may not modify, rebrand, or reskin the application to distribute as your own.
+
+This software is provided "as is", without warranty of any kind, express or
+implied. In no event shall the author be liable for any claim, damages, or other
+liability arising from the use of this software.
